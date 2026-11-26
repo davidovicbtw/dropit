@@ -34,7 +34,7 @@ Networking (TCP Streaming & UDP Discovery)
 Filesystem / OS (Path Sandbox & Atomic Writes)
 ```
 
-For detailed architectural diagrams and design specifications, see [knowledge/architecture/overview.md](knowledge/architecture/overview.md).
+For detailed architectural diagrams and design specifications, see [docs/architecture.md](docs/architecture.md).
 
 ---
 
